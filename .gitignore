@@ -1,0 +1,30 @@
+# Virtual Environments
+venv/
+env/
+.env
+.venv/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Large Datasets / Generated CSVs
+# *.csv
+# refined_df.csv
+# refined_df1.csv
+# refined_with_posters.csv
+
+# IDE / Editor Files
+.vscode/
+.idea/
+tempCodeRunnerFile.py
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
